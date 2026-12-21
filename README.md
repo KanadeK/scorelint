@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/KanadeK/scorelint/actions/workflows/ci.yml/badge.svg)](https://github.com/KanadeK/scorelint/actions/workflows/ci.yml)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776ab)](https://www.python.org/)
-[![MIT License](https://img.shields.io/badge/license-MIT-2ea44f)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 **Offline, explainable cut-risk preflight for stained-glass SVG patterns.**
 
@@ -159,4 +159,4 @@ and [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE)
